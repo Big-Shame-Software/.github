@@ -10,6 +10,7 @@ I should mention how we ship: **source only**. There are no downloads to double-
 | --- | --- |
 | [BestImage](https://github.com/Big-Shame-Software/BestImage) | Scores image files with Apple Vision's aesthetics score and renames them so Finder sorts the best first. |
 | [Gullfire](https://github.com/Big-Shame-Software/Gullfire) | Flies a simulated aircraft over a real city, drawn as green hidden-line wireframes on black. Source only. |
+| [Phantasie](https://github.com/Big-Shame-Software/Phantasie) | Turns one song into a 4K video of moving light, with the credits on it. Source only. |
 
 ## How these are made
 
