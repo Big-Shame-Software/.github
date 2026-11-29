@@ -13,6 +13,10 @@ I should mention how we ship: **source only**. There are no downloads to double-
 | [LevelTrim](https://github.com/Big-Shame-Software/LevelTrim) | Evens out the loudness of a spoken recording and shortens its long pauses. Source only. |
 | [Phantasie](https://github.com/Big-Shame-Software/Phantasie) | Turns one song into a 4K video of moving light, with the credits on it. Source only. |
 
+## Building with a coding agent
+
+If you'd rather not type the build commands yourself, an AI coding agent such as Claude Code, Codex CLI or Qwen Code can read an app's README and build it for you. [Build with a coding agent](https://github.com/Big-Shame-Software/.github/blob/main/BUILD-WITH-AN-AGENT.md) has a prompt to paste and what to check along the way. Building by hand in Xcode still works.
+
 ## How these are made
 
 These apps are written mostly with Claude, with some consulting from ChatGPT and occasional help from Gemini or an on-device Qwen model. No Grok is used. The words on these pages are drafted by Mr. Barker, an AI writing voice, and checked by a person at Big Shame before they go up.
