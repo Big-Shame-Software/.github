@@ -12,6 +12,7 @@ I should mention how we ship: **source only**. There are no downloads to double-
 | [Gullfire](https://github.com/Big-Shame-Software/Gullfire) | Flies a simulated aircraft over a real city, drawn as green hidden-line wireframes on black. Source only. |
 | [HumbleDown](https://github.com/Big-Shame-Software/HumbleDown) | Downloads a Humble Bundle you bought, one file per product in the format you prefer, with each file checked. Not affiliated with Humble Bundle. Source only. |
 | [LevelTrim](https://github.com/Big-Shame-Software/LevelTrim) | Evens out the loudness of a spoken recording and shortens its long pauses. Source only. |
+| [MenuTrek](https://github.com/Big-Shame-Software/MenuTrek) | Runs any menu command of the app in front after you type part of its name. Source only. |
 | [Phantasie](https://github.com/Big-Shame-Software/Phantasie) | Turns one song into a 4K video of moving light, with the credits on it. Source only. |
 
 ## Building with a coding agent
