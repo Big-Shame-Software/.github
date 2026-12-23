@@ -14,6 +14,7 @@ I should mention how we ship: **source only**. There are no downloads to double-
 | [LevelTrim](https://github.com/Big-Shame-Software/LevelTrim) | Evens out the loudness of a spoken recording and shortens its long pauses. Source only. |
 | [MenuTrek](https://github.com/Big-Shame-Software/MenuTrek) | Runs any menu command of the app in front after you type part of its name. Source only. |
 | [Phantasie](https://github.com/Big-Shame-Software/Phantasie) | Turns one song into a 4K video of moving light, with the credits on it. Source only. |
+| [Staged](https://github.com/Big-Shame-Software/Staged) | Plays drawn reels, one scene at a time, with people who walk, drive and talk in speech balloons. Comes with *Plan 9 from Outer Space* and *Street Scene*. Source only. |
 
 ## Building with a coding agent
 
