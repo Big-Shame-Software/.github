@@ -26,4 +26,14 @@ These apps are written mostly with Claude, with some consulting from ChatGPT and
 
 If something here is wrong, please open an issue on that app's repo. We'd rather know.
 
+## Support
+
+The software is free and stays free. Giving money is optional, and it doesn't unlock features or move you up a queue. If you'd like to anyway, we take Bitcoin:
+
+```text
+bc1q78hrpa7f22m9csvgjglj3c0wsrn3uaaa4ms29f
+```
+
+Please check the address before you send. A Bitcoin payment can't be reversed, and we can't refund one.
+
 N©! Big Shame Software. Everything here is public domain.
